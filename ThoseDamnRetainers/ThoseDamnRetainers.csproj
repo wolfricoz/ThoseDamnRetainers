@@ -1,0 +1,18 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <AssemblyName>ThoseDamnRetainers</AssemblyName>
+    <RootNamespace>ThoseDamnRetainers</RootNamespace>
+    <Authors>rico</Authors>
+    <Company />
+    <Description>Bulk item transfer, market listing and repricing for FFXIV retainers, from a panel clipped onto the retainer windows.</Description>
+    <PluginPunchline>Empty your retainer without emptying your patience.</PluginPunchline>
+    <PluginCategoryTags>Utility</PluginCategoryTags>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

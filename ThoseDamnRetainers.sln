@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-0301-11D3-9C58-00C04F79EFBE}") = "ThoseDamnRetainers", "ThoseDamnRetainers\ThoseDamnRetainers.csproj", "{B2C3D4E5-0000-4000-8000-00000000FFB1}"
+EndProject
+Project("{FAE04EC0-0301-11D3-9C58-00C04F79EFBE}") = "ThoseDamnRetainers.Tests", "ThoseDamnRetainers.Tests\ThoseDamnRetainers.Tests.csproj", "{B2C3D4E5-0000-4000-8000-00000000FFB2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2C3D4E5-0000-4000-8000-00000000FFB1}.Debug|x64.ActiveCfg = Debug|x64
+		{B2C3D4E5-0000-4000-8000-00000000FFB1}.Debug|x64.Build.0 = Debug|x64
+		{B2C3D4E5-0000-4000-8000-00000000FFB1}.Release|x64.ActiveCfg = Release|x64
+		{B2C3D4E5-0000-4000-8000-00000000FFB1}.Release|x64.Build.0 = Release|x64
+		{B2C3D4E5-0000-4000-8000-00000000FFB2}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B2C3D4E5-0000-4000-8000-00000000FFB2}.Debug|x64.Build.0 = Debug|Any CPU
+		{B2C3D4E5-0000-4000-8000-00000000FFB2}.Release|x64.ActiveCfg = Release|Any CPU
+		{B2C3D4E5-0000-4000-8000-00000000FFB2}.Release|x64.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

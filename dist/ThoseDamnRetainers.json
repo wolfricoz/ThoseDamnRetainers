@@ -1,0 +1,30 @@
+{
+  "Author": "rico",
+  "Name": "Those Damn Retainers",
+  "InternalName": "ThoseDamnRetainers",
+  "AssemblyVersion": "0.1.0.0",
+  "Description": "A panel that clips onto the retainer windows and does the fetching, stowing and pricing in bulk.\n\n- Lists what is in the open retainer and what is in your own bags, with a search and a category filter\n- Type an amount per item, or take everything the filters are showing, press OK, and the batch is carried across\n- Works both ways: retrieve from the retainer, or stow into it\n- Saved lists, either as an exact amount or as a 'top me up to N' target\n- Build a list straight from a crafting recipe: pick the craft and the number of runs\n- Put items up for sale undercutting the competition, with prices from universalis.app\n- Reprice every listing of an item at once, which matters for things that can only be listed one at a time\n\nYou open the retainer yourself; the plugin never walks anywhere or clicks through NPC menus.\n\nEvery request is throttled and verified before the next is sent, and everything that changes game state goes through a single checked gateway: nothing is sent that the game's own interface would refuse. The first time you reprice or list something it changes one and stops, so you can confirm it took before the rest follows.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "retainer",
+    "inventory",
+    "items",
+    "bulk",
+    "transfer",
+    "market",
+    "marketboard",
+    "selling",
+    "pricing",
+    "undercut"
+  ],
+  "CategoryTags": [
+    "Utility"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Empty your retainer without emptying your patience.",
+  "AcceptsFeedback": false
+}

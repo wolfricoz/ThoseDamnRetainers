@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.cache
+*.sourcelink.json
+
+# IDEs
+.vs/
+.idea/
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NOTE: dist/ is deliberately NOT ignored.
+# It holds latest.zip, which is what the plugin repository serves to anyone who adds
+# pluginmaster.json as a custom repo. Ignoring it would publish a repo with a dead download link.
+!dist/
+!dist/latest.zip
